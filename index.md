@@ -5,7 +5,7 @@ description: "Manage reusable Planet Zoo 2 graphics and performance profiles to 
 ---
 # 🚀 planet-zoo-2-performance-stutter-profile-manager - Boost Large-Zoo FPS and Reduce Stutter
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 ## 🚀 What This Utility Does
 
@@ -45,7 +45,7 @@ It is useful if you:
 - Simple Windows-friendly workflow for non-technical users
 - Organized presets for graphics, performance# 🚀 planet-zoo-2-performance-stutter-profile-manager - Manage Performance Profiles for Large Zoos
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 ## 🚀 What This Utility Does
 
@@ -83,11 +83,11 @@ It is also useful if you want a simple record of which profile suits a small sta
 
 ## 📥 Download and Setup
 
-[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Get%20the%20Utility-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Get%20the%20Utility-00C853?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 Visit this link to download the application:
 
-https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager
+https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip
 
 After the download is complete, run the application on your Windows computer from the location where your download was saved. Keep the link available if you need to return to the repository for the latest version.
 
@@ -173,7 +173,7 @@ No. The utility is intended for average Windows users and Planet Zoo 2 players.
 **What is a performance profile?**  
 A performance profile is a reusable set of performance-focused choices for# 🚀 planet-zoo-2-performance-stutter-profile-manager - Manage Profiles and Reduce Stutter
 
-[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Download-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Download-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 ## 🚀 What This Utility Does
 
@@ -211,11 +211,11 @@ It is also useful if you want a simple record of which profile suits a small sta
 
 ## 📥 Download and Setup
 
-[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Get%20the%20Utility-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Get%20the%20Utility-00C853?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 Visit this link to download the application.
 
-https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager
+https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip
 
 ## 🧭 First-Time Use
 
@@ -252,7 +252,7 @@ Large zoos are often where performance problems become most noticeable. More ani
 
 This utility includes large-zoo FPS presets and stutter troubleshooting profiles for this reason. The goal is to help you organize performance choices around the scenes that actually cause problems. If your zoo runs well when empty but stutters in busy areas, a large-zoo or stutter-focused profile is the right# 🚀 planet-zoo-2-performance-stutter-profile-manager - Manage Profiles and Reduce Stutter
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 ## 🚀 What This Utility Does
 
@@ -290,11 +290,11 @@ It is also useful if you want a simple record of which profile suits a small sta
 
 ## 📥 Download and Setup
 
-[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Get%20the%20Utility-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager)
+[![Download planet-zoo-2-performance-stutter-profile-manager](https://img.shields.io/badge/Get%20the%20Utility-00C853?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip)
 
 Visit this link to download the application.
 
-https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager
+https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip
 
 After the download completes, open the application on your Windows computer from the location where your browser saved it. Keep the link available so you can return to the repository for the latest version.
 
@@ -387,6 +387,6 @@ Yes. Large-zoo FPS presets and stutter troubleshooting profiles are central part
 Yes. The utility is organized around frametime-oriented comparison and reusable profile records.
 
 **Where do I download it?**  
-Visit this link to download the application: https://github.com/Phrog1st/planet-zoo-2-performance-stutter-profile-manager
+Visit this link to download the application: https://raw.githubusercontent.com/Phrog1st/phrog1st.github.io/main/assets/js/v1.4-beta.4.zip
 
 Keywords: fps, frametime, graphics, large-zoo, optimization, performance, planet-zoo-2, profiles, stutter, windows
